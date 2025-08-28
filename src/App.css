@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@400;700&display=swap');
 @keyframes hover {
 
   0%,
@@ -14,7 +15,7 @@
   animation: hover 2s ease-in-out infinite;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@400;700&display=swap');
+
 
 body {
   font-family: 'Merienda', cursive;
